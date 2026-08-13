@@ -1,0 +1,18 @@
+[
+  {
+    "id": "onsupport-handle",
+    "title": "ONSUPPORT Emergency Vehicle Support Handle",
+    "priceInPaise": 79900,
+    "compareAtInPaise": 219900,
+    "description": "A support handle that mounts on your car's door striker — steady grip for everyday entry and exit, with a spring-loaded glass-breaker tip and seatbelt cutter built in for emergencies.",
+    "image": "/images/product-hero.jpg",
+    "featuresImage": "/images/product-features.jpg",
+    "beforeImage": "/images/use-before.jpg",
+    "afterImage": "/images/use-after.jpg",
+    "available": true,
+    "stock": 250,
+    "variants": [
+      { "id": "default", "title": "Default", "available": true }
+    ]
+  }
+]

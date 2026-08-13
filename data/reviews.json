@@ -1,0 +1,5 @@
+[
+  { "id": "r1", "name": "Customer name", "location": "", "stars": 5, "quote": "Replace with a real customer review — edit data/reviews.json." },
+  { "id": "r2", "name": "Customer name", "location": "", "stars": 5, "quote": "Replace with a real customer review — edit data/reviews.json." },
+  { "id": "r3", "name": "Customer name", "location": "", "stars": 5, "quote": "Replace with a real customer review — edit data/reviews.json." }
+]
